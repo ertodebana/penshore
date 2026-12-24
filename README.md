@@ -7,8 +7,8 @@ Amacı tek bir soruya cevap vermek: **bu iPad'de yazmak iyi hissettiriyor mu?**
 - Xcode 15 veya üstü
 - Dış kütüphane yok
 
-> Bu kod bir Mac'te derlenmeden teslim edildi. İlk derlemede hata çıkarsa
-> hata metnini olduğu gibi gönder, düzeltilsin.
+> GitHub'ın Mac'inde Xcode 26.6 ile derlendi; kayıt testleri ve sanal iPad'de dokunarak gezme
+> testi geçti. Gerçek iPad'de ve Apple Pencil'la henüz denenmedi.
 
 ## iPad'e kurma (Mac'i olan arkadaş için)
 
@@ -27,8 +27,8 @@ Amacı tek bir soruya cevap vermek: **bu iPad'de yazmak iyi hissettiriyor mu?**
 ## Mac olmadan derlenip derlenmediğini görme
 
 Klasörü GitHub'da bir repoya gönder. `.github/workflows/build.yml` GitHub'ın Mac makinesinde
-projeyi derler ve kayıt testlerini çalıştırır. iPad'e kurulum yapmaz, sadece kodun sağlam
-olduğunu söyler.
+projeyi derler, testleri çalıştırır ve sanal iPad'den ekran görüntüleri alır. Görüntüler
+Actions sayfasında ilgili çalışmanın altındaki `screens-and-log` dosyasında. iPad'e kurulum yapmaz.
 
 ## Denerken bakılacaklar
 
@@ -60,3 +60,4 @@ bu sürümde ekranda görünmez.
 | `PageGeometry.swift` | Döndürülmüş ve kırpılmış sayfalar |
 | `ReaderView.swift`, `HomeView.swift` | Ekranlar |
 | `InkWriterTests.swift` | Kayıt testleri |
+| `ScreensTests.swift` | Uygulamayı gezen test |
