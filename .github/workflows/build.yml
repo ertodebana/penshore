@@ -1,0 +1,41 @@
+name: Build and test
+
+on:
+  push:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  ipad:
+    runs-on: macos-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Find an iPad simulator
+        run: |
+          xcodebuild -version
+          ID=$(xcrun simctl list devices available | grep "iPad" | grep -Eo "[0-9A-F-]{36}" | head -1)
+          test -n "$ID" || { echo "No iPad simulator found"; exit 1; }
+          echo "SIM_ID=$ID" >> "$GITHUB_ENV"
+
+      - name: Build and run tests
+        run: |
+          set -o pipefail
+          xcodebuild test \
+            -project Penshore.xcodeproj \
+            -scheme Penshore \
+            -destination "platform=iOS Simulator,id=$SIM_ID" \
+            -resultBundlePath Result.xcresult \
+            CODE_SIGNING_ALLOWED=NO | tee build.log
+
+      - name: Keep the log if it failed
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: build-log
+          path: |
+            build.log
+            Result.xcresult

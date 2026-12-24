@@ -1,0 +1,105 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		A10000000000000000000002 /* PenshoreApp.swift */ = {isa = PBXBuildFile; fileRef = A10000000000000000000001;};
+		A10000000000000000000004 /* HomeView.swift */ = {isa = PBXBuildFile; fileRef = A10000000000000000000003;};
+		A10000000000000000000006 /* Library.swift */ = {isa = PBXBuildFile; fileRef = A10000000000000000000005;};
+		A10000000000000000000008 /* ReaderView.swift */ = {isa = PBXBuildFile; fileRef = A10000000000000000000007;};
+		A1000000000000000000000A /* ReaderModel.swift */ = {isa = PBXBuildFile; fileRef = A10000000000000000000009;};
+		A1000000000000000000000C /* PageCanvasController.swift */ = {isa = PBXBuildFile; fileRef = A1000000000000000000000B;};
+		A1000000000000000000000E /* PageTileView.swift */ = {isa = PBXBuildFile; fileRef = A1000000000000000000000D;};
+		A10000000000000000000010 /* PageGeometry.swift */ = {isa = PBXBuildFile; fileRef = A1000000000000000000000F;};
+		A10000000000000000000012 /* InkSession.swift */ = {isa = PBXBuildFile; fileRef = A10000000000000000000011;};
+		A10000000000000000000014 /* InkWriter.swift */ = {isa = PBXBuildFile; fileRef = A10000000000000000000013;};
+		A10000000000000000000016 /* InkWriterTests.swift */ = {isa = PBXBuildFile; fileRef = A10000000000000000000015;};
+		A10000000000000000000018 /* Assets.xcassets */ = {isa = PBXBuildFile; fileRef = A10000000000000000000017;};
+		A1000000000000000000001A /* Sample.pdf */ = {isa = PBXBuildFile; fileRef = A10000000000000000000019;};
+		A1000000000000000000001E /* Localizable.strings */ = {isa = PBXBuildFile; fileRef = A1000000000000000000001D;};
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		A10000000000000000000031 /* proxy */ = {isa = PBXContainerItemProxy; containerPortal = A10000000000000000000030; proxyType = 1; remoteGlobalIDString = A1000000000000000000002C; remoteInfo = Penshore;};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		A10000000000000000000001 /* PenshoreApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "PenshoreApp.swift"; sourceTree = "<group>";};
+		A10000000000000000000003 /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "HomeView.swift"; sourceTree = "<group>";};
+		A10000000000000000000005 /* Library.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Library.swift"; sourceTree = "<group>";};
+		A10000000000000000000007 /* ReaderView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "ReaderView.swift"; sourceTree = "<group>";};
+		A10000000000000000000009 /* ReaderModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "ReaderModel.swift"; sourceTree = "<group>";};
+		A1000000000000000000000B /* PageCanvasController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "PageCanvasController.swift"; sourceTree = "<group>";};
+		A1000000000000000000000D /* PageTileView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "PageTileView.swift"; sourceTree = "<group>";};
+		A1000000000000000000000F /* PageGeometry.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "PageGeometry.swift"; sourceTree = "<group>";};
+		A10000000000000000000011 /* InkSession.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "InkSession.swift"; sourceTree = "<group>";};
+		A10000000000000000000013 /* InkWriter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "InkWriter.swift"; sourceTree = "<group>";};
+		A10000000000000000000015 /* InkWriterTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "InkWriterTests.swift"; sourceTree = "<group>";};
+		A10000000000000000000017 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Assets.xcassets"; sourceTree = "<group>";};
+		A10000000000000000000019 /* Sample.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; path = "Sample.pdf"; sourceTree = "<group>";};
+		A1000000000000000000001B /* strings-en */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = en; path = "en.lproj/Localizable.strings"; sourceTree = "<group>";};
+		A1000000000000000000001C /* strings-tr */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = tr; path = "tr.lproj/Localizable.strings"; sourceTree = "<group>";};
+		A1000000000000000000001F /* Penshore.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Penshore.app; sourceTree = BUILT_PRODUCTS_DIR;};
+		A10000000000000000000020 /* PenshoreTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = PenshoreTests.xctest; sourceTree = BUILT_PRODUCTS_DIR;};
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		A10000000000000000000027 /* Frameworks */ = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; runOnlyForDeploymentPostprocessing = 0; files = ();};
+		A10000000000000000000028 /* Frameworks */ = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; runOnlyForDeploymentPostprocessing = 0; files = ();};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		A10000000000000000000024 /* root */ = {isa = PBXGroup; children = (A10000000000000000000021, A10000000000000000000022, A10000000000000000000023,); sourceTree = "<group>";};
+		A10000000000000000000021 /* Penshore */ = {isa = PBXGroup; children = (A10000000000000000000001, A10000000000000000000003, A10000000000000000000005, A10000000000000000000007, A10000000000000000000009, A1000000000000000000000B, A1000000000000000000000D, A1000000000000000000000F, A10000000000000000000011, A10000000000000000000013, A10000000000000000000017, A10000000000000000000019, A1000000000000000000001D,); path = Penshore; sourceTree = "<group>";};
+		A10000000000000000000022 /* PenshoreTests */ = {isa = PBXGroup; children = (A10000000000000000000015,); path = PenshoreTests; sourceTree = "<group>";};
+		A10000000000000000000023 /* Products */ = {isa = PBXGroup; children = (A1000000000000000000001F, A10000000000000000000020,); name = Products; sourceTree = "<group>";};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		A1000000000000000000002C /* Penshore */ = {isa = PBXNativeTarget; buildConfigurationList = A1000000000000000000002B; buildPhases = (A10000000000000000000025, A10000000000000000000027, A10000000000000000000029,); buildRules = (); dependencies = (); name = Penshore; productName = Penshore; productReference = A1000000000000000000001F; productType = "com.apple.product-type.application";};
+		A1000000000000000000002F /* PenshoreTests */ = {isa = PBXNativeTarget; buildConfigurationList = A1000000000000000000002D; buildPhases = (A10000000000000000000026, A10000000000000000000028, A1000000000000000000002A,); buildRules = (); dependencies = (A1000000000000000000002E,); name = PenshoreTests; productName = PenshoreTests; productReference = A10000000000000000000020; productType = "com.apple.product-type.bundle.unit-test";};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		A10000000000000000000030 /* Project */ = {isa = PBXProject; attributes = {BuildIndependentTargetsInParallel = 1; LastUpgradeCheck = 1500; TargetAttributes = {A1000000000000000000002F = {TestTargetID = A1000000000000000000002C;};};}; buildConfigurationList = A10000000000000000000032; compatibilityVersion = "Xcode 14.0"; developmentRegion = en; hasScannedForEncodings = 0; knownRegions = (en, tr, Base,); mainGroup = A10000000000000000000024; productRefGroup = A10000000000000000000023; projectDirPath = ""; projectRoot = ""; targets = (A1000000000000000000002C, A1000000000000000000002F,);};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		A10000000000000000000029 /* Resources */ = {isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; runOnlyForDeploymentPostprocessing = 0; files = (A10000000000000000000018, A1000000000000000000001A, A1000000000000000000001E,);};
+		A1000000000000000000002A /* Resources */ = {isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; runOnlyForDeploymentPostprocessing = 0; files = ();};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		A10000000000000000000025 /* Sources */ = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; runOnlyForDeploymentPostprocessing = 0; files = (A10000000000000000000002, A10000000000000000000004, A10000000000000000000006, A10000000000000000000008, A1000000000000000000000A, A1000000000000000000000C, A1000000000000000000000E, A10000000000000000000010, A10000000000000000000012, A10000000000000000000014,);};
+		A10000000000000000000026 /* Sources */ = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; runOnlyForDeploymentPostprocessing = 0; files = (A10000000000000000000016,);};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		A1000000000000000000002E /* dep */ = {isa = PBXTargetDependency; target = A1000000000000000000002C; targetProxy = A10000000000000000000031;};
+/* End PBXTargetDependency section */
+
+/* Begin PBXVariantGroup section */
+		A1000000000000000000001D /* Localizable.strings */ = {isa = PBXVariantGroup; children = (A1000000000000000000001B, A1000000000000000000001C,); name = Localizable.strings; sourceTree = "<group>";};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		A10000000000000000000033 /* Debug */ = {isa = XCBuildConfiguration; buildSettings = {ALWAYS_SEARCH_USER_PATHS = NO; CLANG_ENABLE_MODULES = YES; CLANG_ENABLE_OBJC_ARC = YES; DEBUG_INFORMATION_FORMAT = dwarf; ENABLE_STRICT_OBJC_MSGSEND = YES; ENABLE_TESTABILITY = YES; GCC_NO_COMMON_BLOCKS = YES; GCC_OPTIMIZATION_LEVEL = 0; IPHONEOS_DEPLOYMENT_TARGET = 17.0; ONLY_ACTIVE_ARCH = YES; SDKROOT = iphoneos; SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG; SWIFT_OPTIMIZATION_LEVEL = "-Onone"; SWIFT_VERSION = 5.0;}; name = Debug;};
+		A10000000000000000000034 /* Release */ = {isa = XCBuildConfiguration; buildSettings = {ALWAYS_SEARCH_USER_PATHS = NO; CLANG_ENABLE_MODULES = YES; CLANG_ENABLE_OBJC_ARC = YES; DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym"; ENABLE_STRICT_OBJC_MSGSEND = YES; GCC_NO_COMMON_BLOCKS = YES; IPHONEOS_DEPLOYMENT_TARGET = 17.0; SDKROOT = iphoneos; SWIFT_COMPILATION_MODE = wholemodule; SWIFT_VERSION = 5.0; VALIDATE_PRODUCT = YES;}; name = Release;};
+		A10000000000000000000035 /* Debug */ = {isa = XCBuildConfiguration; buildSettings = {ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon; CODE_SIGN_STYLE = Automatic; CURRENT_PROJECT_VERSION = 1; DEVELOPMENT_TEAM = ""; GENERATE_INFOPLIST_FILE = YES; INFOPLIST_KEY_CFBundleDisplayName = Penshore; INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.productivity"; INFOPLIST_KEY_LSSupportsOpeningDocumentsInPlace = YES; INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES; INFOPLIST_KEY_UIFileSharingEnabled = YES; INFOPLIST_KEY_UILaunchScreen_Generation = YES; INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight"; LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks"; MARKETING_VERSION = 0.1; PRODUCT_BUNDLE_IDENTIFIER = app.penshore.trial; PRODUCT_NAME = "$(TARGET_NAME)"; SUPPORTED_PLATFORMS = "iphoneos iphonesimulator"; SUPPORTS_MACCATALYST = NO; TARGETED_DEVICE_FAMILY = 2;}; name = Debug;};
+		A10000000000000000000036 /* Release */ = {isa = XCBuildConfiguration; buildSettings = {ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon; CODE_SIGN_STYLE = Automatic; CURRENT_PROJECT_VERSION = 1; DEVELOPMENT_TEAM = ""; GENERATE_INFOPLIST_FILE = YES; INFOPLIST_KEY_CFBundleDisplayName = Penshore; INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.productivity"; INFOPLIST_KEY_LSSupportsOpeningDocumentsInPlace = YES; INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES; INFOPLIST_KEY_UIFileSharingEnabled = YES; INFOPLIST_KEY_UILaunchScreen_Generation = YES; INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight"; LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks"; MARKETING_VERSION = 0.1; PRODUCT_BUNDLE_IDENTIFIER = app.penshore.trial; PRODUCT_NAME = "$(TARGET_NAME)"; SUPPORTED_PLATFORMS = "iphoneos iphonesimulator"; SUPPORTS_MACCATALYST = NO; TARGETED_DEVICE_FAMILY = 2;}; name = Release;};
+		A10000000000000000000037 /* Debug */ = {isa = XCBuildConfiguration; buildSettings = {BUNDLE_LOADER = "$(TEST_HOST)"; CODE_SIGN_STYLE = Automatic; CURRENT_PROJECT_VERSION = 1; DEVELOPMENT_TEAM = ""; GENERATE_INFOPLIST_FILE = YES; MARKETING_VERSION = 0.1; PRODUCT_BUNDLE_IDENTIFIER = app.penshore.trial.tests; PRODUCT_NAME = "$(TARGET_NAME)"; TARGETED_DEVICE_FAMILY = 2; TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Penshore.app/Penshore";}; name = Debug;};
+		A10000000000000000000038 /* Release */ = {isa = XCBuildConfiguration; buildSettings = {BUNDLE_LOADER = "$(TEST_HOST)"; CODE_SIGN_STYLE = Automatic; CURRENT_PROJECT_VERSION = 1; DEVELOPMENT_TEAM = ""; GENERATE_INFOPLIST_FILE = YES; MARKETING_VERSION = 0.1; PRODUCT_BUNDLE_IDENTIFIER = app.penshore.trial.tests; PRODUCT_NAME = "$(TARGET_NAME)"; TARGETED_DEVICE_FAMILY = 2; TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Penshore.app/Penshore";}; name = Release;};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		A10000000000000000000032 /* proj */ = {isa = XCConfigurationList; buildConfigurations = (A10000000000000000000033, A10000000000000000000034,); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release;};
+		A1000000000000000000002B /* app */ = {isa = XCConfigurationList; buildConfigurations = (A10000000000000000000035, A10000000000000000000036,); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release;};
+		A1000000000000000000002D /* test */ = {isa = XCConfigurationList; buildConfigurations = (A10000000000000000000037, A10000000000000000000038,); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release;};
+/* End XCConfigurationList section */
+	};
+	rootObject = A10000000000000000000030 /* Project object */;
+}
