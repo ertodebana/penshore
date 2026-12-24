@@ -31,11 +31,14 @@ jobs:
             -resultBundlePath Result.xcresult \
             CODE_SIGNING_ALLOWED=NO | tee build.log
 
-      - name: Keep the log if it failed
-        if: failure()
-        uses: actions/upload-artifact@v4
+      - name: Collect screenshots
+        if: always()
+        run: xcrun xcresulttool export attachments --path Result.xcresult --output-path screens || true
+
+      - uses: actions/upload-artifact@v4
+        if: always()
         with:
-          name: build-log
+          name: screens-and-log
           path: |
+            screens
             build.log
-            Result.xcresult
