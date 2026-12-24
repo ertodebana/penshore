@@ -13,12 +13,11 @@ final class ScreensTests: XCTestCase {
 
     func testWriteZoomSaveAndReopen() throws {
         // İlk açılış
-        let sample = app.buttons["Try the sample page"]
-        XCTAssertTrue(sample.waitForExistence(timeout: 20))
+        XCTAssertTrue(app.buttons["Add PDF"].waitForExistence(timeout: 20))
         keep("1-first-open")
 
         // Parmakla yaz
-        sample.tap()
+        try openTestFile()
         let undo = app.buttons["Undo"]
         XCTAssertTrue(undo.waitForExistence(timeout: 20))
         sleep(2)
@@ -57,7 +56,7 @@ final class ScreensTests: XCTestCase {
 
         // Kaydet, listeye dön, yeniden aç
         app.buttons["Library"].tap()
-        let file = app.buttons.containing(.staticText, identifier: "Sample").firstMatch
+        let file = app.buttons.containing(.staticText, identifier: "Biyoloji 9").firstMatch
         XCTAssertTrue(file.waitForExistence(timeout: 20))
         sleep(1)
         keep("5-library")
@@ -65,6 +64,17 @@ final class ScreensTests: XCTestCase {
         XCTAssertTrue(undo.waitForExistence(timeout: 20))
         sleep(2)
         keep("6-reopened")
+    }
+
+    /// Boş kitaplık görüntüsünden sonra uygulamayı test PDF'iyle yeniden açar.
+    private func openTestFile() throws {
+        app.terminate()
+        let pdf = try XCTUnwrap(Bundle(for: Self.self).url(forResource: "Biyoloji 9", withExtension: "pdf"))
+        app.launchEnvironment["PENSHORE_TEST_PDF"] = pdf.path
+        app.launch()
+        let file = app.buttons.containing(.staticText, identifier: "Biyoloji 9").firstMatch
+        XCTAssertTrue(file.waitForExistence(timeout: 20))
+        file.tap()
     }
 
     private func point(_ x: CGFloat, _ y: CGFloat) -> XCUICoordinate {

@@ -12,7 +12,12 @@ struct HomeView: View {
         ZStack {
             if library.files.isEmpty { firstOpen } else { list }
         }
-        .onAppear { library.reload() }
+        .onAppear {
+            #if DEBUG
+            library.addTestFile()
+            #endif
+            library.reload()
+        }
         .fileImporter(isPresented: $picking, allowedContentTypes: [.pdf]) { result in
             switch result {
             case .success(let url): add { try library.add(url) }
@@ -58,9 +63,6 @@ struct HomeView: View {
                         .background(Color(uiColor: Theme.ink), in: RoundedRectangle(cornerRadius: 14))
                 }
                 .padding(.top, 28)
-                Button("Try the sample page") { add { try library.addSample() } }
-                    .frame(height: 44)
-                    .padding(.top, 8)
             }
             .frame(maxWidth: .infinity, maxHeight: .infinity)
             .padding(.bottom, 130)
@@ -95,8 +97,7 @@ struct HomeView: View {
             .listStyle(.plain)
             .navigationTitle("Library")
             .toolbar {
-                ToolbarItemGroup(placement: .primaryAction) {
-                    Button("Sample page") { add { try library.addSample() } }
+                ToolbarItem(placement: .primaryAction) {
                     Button { picking = true } label: { Label("Add PDF", systemImage: "plus") }
                 }
             }

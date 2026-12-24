@@ -41,12 +41,15 @@ final class Library: ObservableObject {
         return LibraryFile(url: target, modified: Date())
     }
 
-    func addSample() throws -> LibraryFile {
-        guard let sample = Bundle.main.url(forResource: "Sample", withExtension: "pdf") else {
-            throw CocoaError(.fileNoSuchFile)
-        }
-        return try add(sample)
+    #if DEBUG
+    /// Otomatik testler dosya seçiciyi gezmesin diye. Yayın sürümünde bu kod yok.
+    func addTestFile() {
+        guard let path = ProcessInfo.processInfo.environment["PENSHORE_TEST_PDF"] else { return }
+        let source = URL(fileURLWithPath: path)
+        let target = Library.folder.appendingPathComponent(source.lastPathComponent)
+        if !FileManager.default.fileExists(atPath: target.path) { _ = try? add(source) }
     }
+    #endif
 
     func delete(_ file: LibraryFile) {
         try? FileManager.default.removeItem(at: file.url)

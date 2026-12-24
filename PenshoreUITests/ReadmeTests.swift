@@ -12,12 +12,11 @@ final class ReadmeTests: XCTestCase {
     }
 
     func testScreens() throws {
-        let sample = app.buttons["Örnek sayfayla dene"]
-        XCTAssertTrue(sample.waitForExistence(timeout: 20))
+        XCTAssertTrue(app.buttons["PDF ekle"].waitForExistence(timeout: 20))
         sleep(1)
         keep("ilk-acilis")
 
-        sample.tap()
+        try openTestFile()
         XCTAssertTrue(app.buttons["Geri al"].waitForExistence(timeout: 20))
         sleep(2)
 
@@ -63,6 +62,17 @@ final class ReadmeTests: XCTestCase {
                 })
             }
         }
+    }
+
+    /// Boş kitaplık görüntüsünden sonra uygulamayı test PDF'iyle yeniden açar.
+    private func openTestFile() throws {
+        app.terminate()
+        let pdf = try XCTUnwrap(Bundle(for: Self.self).url(forResource: "Biyoloji 9", withExtension: "pdf"))
+        app.launchEnvironment["PENSHORE_TEST_PDF"] = pdf.path
+        app.launch()
+        let file = app.buttons.containing(.staticText, identifier: "Biyoloji 9").firstMatch
+        XCTAssertTrue(file.waitForExistence(timeout: 20))
+        file.tap()
     }
 
     /// Noktaları sırayla düz çizgilerle birleştirir.

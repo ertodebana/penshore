@@ -55,7 +55,7 @@ Actions sayfasında ilgili çalışmanın altındaki `screens-and-log` dosyasın
 
 ## Denerken bakılacaklar
 
-"Örnek sayfayla dene" üç sayfalık bir PDF açar: normal metin, taranmış sayfa, çizgili boş sayfa.
+Kendi PDF'lerinle dene. Biri metinli bir kitap, biri taranmış sayfalar olsun.
 
 1. **Gecikme:** Hızlı yazarken çizgi kalem ucunu geriden mi takip ediyor?
 2. **Avuç içi:** Elini ekrana dayayınca iz kalıyor mu? (Kalem ilk değdiğinde parmakla çizim kapanır.)
@@ -64,7 +64,7 @@ Actions sayfasında ilgili çalışmanın altındaki `screens-and-log` dosyasın
 4. **Kalem çubuğu:** Yazarken solması rahat mı, rahatsız mı ediyor?
 5. **Kayıt:** Yaz, Kitaplık'a dön, dosyayı Dosyalar uygulamasından aç. Yazı orada görünüyor mu?
    Penshore'da yeniden açınca silgiyle silinebiliyor mu?
-6. **Taranmış sayfa:** İkinci sayfada takılma var mı?
+6. **Taranmış PDF:** Yazarken ya da sayfa çevirirken takılma var mı?
 
 ## Bu denemede olmayanlar
 

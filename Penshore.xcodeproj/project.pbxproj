@@ -19,7 +19,7 @@
 		A10000000000000000000014 /* InkWriter.swift */ = {isa = PBXBuildFile; fileRef = A10000000000000000000013;};
 		A10000000000000000000016 /* InkWriterTests.swift */ = {isa = PBXBuildFile; fileRef = A10000000000000000000015;};
 		A10000000000000000000018 /* Assets.xcassets */ = {isa = PBXBuildFile; fileRef = A10000000000000000000017;};
-		A1000000000000000000001A /* Sample.pdf */ = {isa = PBXBuildFile; fileRef = A10000000000000000000019;};
+		A1000000000000000000001A /* Biyoloji 9.pdf */ = {isa = PBXBuildFile; fileRef = A10000000000000000000019;};
 		A1000000000000000000001E /* Localizable.strings */ = {isa = PBXBuildFile; fileRef = A1000000000000000000001D;};
 		B20000000000000000000002 /* ScreensTests.swift */ = {isa = PBXBuildFile; fileRef = B20000000000000000000001;};
 		B2000000000000000000000F /* ReadmeTests.swift */ = {isa = PBXBuildFile; fileRef = B2000000000000000000000E;};
@@ -43,7 +43,7 @@
 		A10000000000000000000013 /* InkWriter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "InkWriter.swift"; sourceTree = "<group>";};
 		A10000000000000000000015 /* InkWriterTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "InkWriterTests.swift"; sourceTree = "<group>";};
 		A10000000000000000000017 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Assets.xcassets"; sourceTree = "<group>";};
-		A10000000000000000000019 /* Sample.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; path = "Sample.pdf"; sourceTree = "<group>";};
+		A10000000000000000000019 /* Biyoloji 9.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; path = "Biyoloji 9.pdf"; sourceTree = "<group>";};
 		A1000000000000000000001B /* strings-en */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = en; path = "en.lproj/Localizable.strings"; sourceTree = "<group>";};
 		A1000000000000000000001C /* strings-tr */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = tr; path = "tr.lproj/Localizable.strings"; sourceTree = "<group>";};
 		A1000000000000000000001F /* Penshore.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Penshore.app; sourceTree = BUILT_PRODUCTS_DIR;};
@@ -61,10 +61,10 @@
 
 /* Begin PBXGroup section */
 		A10000000000000000000024 /* root */ = {isa = PBXGroup; children = (A10000000000000000000021, A10000000000000000000022, B20000000000000000000004, A10000000000000000000023,); sourceTree = "<group>";};
-		A10000000000000000000021 /* Penshore */ = {isa = PBXGroup; children = (A10000000000000000000001, A10000000000000000000003, A10000000000000000000005, A10000000000000000000007, A10000000000000000000009, A1000000000000000000000B, A1000000000000000000000D, A1000000000000000000000F, A10000000000000000000011, A10000000000000000000013, A10000000000000000000017, A10000000000000000000019, A1000000000000000000001D,); path = Penshore; sourceTree = "<group>";};
+		A10000000000000000000021 /* Penshore */ = {isa = PBXGroup; children = (A10000000000000000000001, A10000000000000000000003, A10000000000000000000005, A10000000000000000000007, A10000000000000000000009, A1000000000000000000000B, A1000000000000000000000D, A1000000000000000000000F, A10000000000000000000011, A10000000000000000000013, A10000000000000000000017, A1000000000000000000001D,); path = Penshore; sourceTree = "<group>";};
 		A10000000000000000000022 /* PenshoreTests */ = {isa = PBXGroup; children = (A10000000000000000000015,); path = PenshoreTests; sourceTree = "<group>";};
 		A10000000000000000000023 /* Products */ = {isa = PBXGroup; children = (A1000000000000000000001F, A10000000000000000000020, B20000000000000000000003,); name = Products; sourceTree = "<group>";};
-		B20000000000000000000004 /* PenshoreUITests */ = {isa = PBXGroup; children = (B20000000000000000000001, B2000000000000000000000E,); path = PenshoreUITests; sourceTree = "<group>";};
+		B20000000000000000000004 /* PenshoreUITests */ = {isa = PBXGroup; children = (B20000000000000000000001, B2000000000000000000000E, A10000000000000000000019,); path = PenshoreUITests; sourceTree = "<group>";};
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
@@ -78,9 +78,9 @@
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
-		A10000000000000000000029 /* Resources */ = {isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; runOnlyForDeploymentPostprocessing = 0; files = (A10000000000000000000018, A1000000000000000000001A, A1000000000000000000001E,);};
+		A10000000000000000000029 /* Resources */ = {isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; runOnlyForDeploymentPostprocessing = 0; files = (A10000000000000000000018, A1000000000000000000001E,);};
 		A1000000000000000000002A /* Resources */ = {isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; runOnlyForDeploymentPostprocessing = 0; files = ();};
-		B20000000000000000000007 /* Resources */ = {isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; runOnlyForDeploymentPostprocessing = 0; files = ();};
+		B20000000000000000000007 /* Resources */ = {isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; runOnlyForDeploymentPostprocessing = 0; files = (A1000000000000000000001A,);};
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */

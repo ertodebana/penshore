@@ -20,7 +20,7 @@ body:
     attributes:
       label: Hatayı nasıl tekrar görürüz?
       placeholder: |
-        1. Örnek sayfayı aç
+        1. Bir PDF aç
         2. İki kez dokunup yakınlaştır
         3. ...
     validations:
@@ -50,7 +50,6 @@ body:
       options:
         - Metni seçilebilen normal PDF
         - Taranmış sayfalar
-        - Uygulamadaki örnek sayfa
         - Bilmiyorum
     validations:
       required: true
