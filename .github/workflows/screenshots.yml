@@ -46,14 +46,14 @@ jobs:
       - name: Collect them
         run: |
           xcrun xcresulttool export attachments --path Result.xcresult --output-path raw
-          mkdir -p docs/screens
+          rm -rf docs/screens && mkdir -p docs/screens
           python3 - <<'PY'
           import json, shutil
           for test in json.load(open("raw/manifest.json")):
               for item in test["attachments"]:
                   # "yazma_0_<UUID>.png" -> "yazma.png"
                   name = item["suggestedHumanReadableName"].split("_")[0]
-                  if item["exportedFileName"].endswith(".png"):
+                  if item["exportedFileName"].lower().endswith(".png"):
                       shutil.copy("raw/" + item["exportedFileName"], f"docs/screens/{name}.png")
           PY
           sips --resampleWidth 1400 docs/screens/*.png
