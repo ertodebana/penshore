@@ -61,10 +61,11 @@ Kendi PDF'lerinle dene. Biri metinli bir kitap, biri taranmış sayfalar olsun.
 2. **Avuç içi:** Elini ekrana dayayınca iz kalıyor mu? (Kalem ilk değdiğinde parmakla çizim kapanır.)
 3. **Yakınlaştırma:** Yakınlaştırınca yazı ve sayfa net mi? İkisi birbirinden kayıyor mu?
    Çift dokunma ve kilit düğmesi iş görüyor mu?
-4. **Kalem çubuğu:** Yazarken solması rahat mı, rahatsız mı ediyor?
-5. **Kayıt:** Yaz, Kitaplık'a dön, dosyayı Dosyalar uygulamasından aç. Yazı orada görünüyor mu?
+4. **Fosforlu:** Kalınlığı elinin açısına göre değişiyor mu, rahatsız ediyor mu?
+5. **Kalem çubuğu:** Yazarken solması rahat mı, rahatsız mı ediyor?
+6. **Kayıt:** Yaz, Kitaplık'a dön, dosyayı Dosyalar uygulamasından aç. Yazı orada görünüyor mu?
    Penshore'da yeniden açınca silgiyle silinebiliyor mu?
-6. **Taranmış PDF:** Yazarken ya da sayfa çevirirken takılma var mı?
+7. **Taranmış PDF:** Yazarken ya da sayfa çevirirken takılma var mı?
 
 ## Bu denemede olmayanlar
 

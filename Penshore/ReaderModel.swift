@@ -66,8 +66,9 @@ final class ReaderModel: ObservableObject {
             return inking(.pencil, color: color, width: [2, 4, 8][widthIndex])
         case .highlighter:
             // Yarı saydam: altındaki metin siyah kalsın, solmasın.
-            // .marker değil: onun ucu yassı, kalınlığı elin açısına göre değişiyor.
-            return inking(.monoline, color: Theme.marker, width: [10, 16, 24][widthIndex])
+            // Bilinen eksik: ucu yassı, kalınlığı elin açısına göre değişiyor. Kalınlığı sabit olan
+            // .monoline en fazla 4 punto olabildiği için kullanılamadı.
+            return inking(.marker, color: Theme.marker, width: [10, 16, 24][widthIndex])
         case .eraser:
             return PKEraserTool(.bitmap)
         }
