@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Nasıl katkı verebilirim?
+    url: https://github.com/ertodebana/penshore/blob/main/CONTRIBUTING.md
+    about: Kurulum, kod kuralları ve pull request adımları

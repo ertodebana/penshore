@@ -28,6 +28,7 @@ jobs:
             -project Penshore.xcodeproj \
             -scheme Penshore \
             -destination "platform=iOS Simulator,id=$SIM_ID" \
+            -skip-testing:PenshoreUITests/ReadmeTests \
             -resultBundlePath Result.xcresult \
             CODE_SIGNING_ALLOWED=NO | tee build.log
 

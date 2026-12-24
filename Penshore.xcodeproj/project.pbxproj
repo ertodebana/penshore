@@ -22,6 +22,7 @@
 		A1000000000000000000001A /* Sample.pdf */ = {isa = PBXBuildFile; fileRef = A10000000000000000000019;};
 		A1000000000000000000001E /* Localizable.strings */ = {isa = PBXBuildFile; fileRef = A1000000000000000000001D;};
 		B20000000000000000000002 /* ScreensTests.swift */ = {isa = PBXBuildFile; fileRef = B20000000000000000000001;};
+		B2000000000000000000000F /* ReadmeTests.swift */ = {isa = PBXBuildFile; fileRef = B2000000000000000000000E;};
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -49,6 +50,7 @@
 		A10000000000000000000020 /* PenshoreTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = PenshoreTests.xctest; sourceTree = BUILT_PRODUCTS_DIR;};
 		B20000000000000000000001 /* ScreensTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "ScreensTests.swift"; sourceTree = "<group>";};
 		B20000000000000000000003 /* PenshoreUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = PenshoreUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR;};
+		B2000000000000000000000E /* ReadmeTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "ReadmeTests.swift"; sourceTree = "<group>";};
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -62,7 +64,7 @@
 		A10000000000000000000021 /* Penshore */ = {isa = PBXGroup; children = (A10000000000000000000001, A10000000000000000000003, A10000000000000000000005, A10000000000000000000007, A10000000000000000000009, A1000000000000000000000B, A1000000000000000000000D, A1000000000000000000000F, A10000000000000000000011, A10000000000000000000013, A10000000000000000000017, A10000000000000000000019, A1000000000000000000001D,); path = Penshore; sourceTree = "<group>";};
 		A10000000000000000000022 /* PenshoreTests */ = {isa = PBXGroup; children = (A10000000000000000000015,); path = PenshoreTests; sourceTree = "<group>";};
 		A10000000000000000000023 /* Products */ = {isa = PBXGroup; children = (A1000000000000000000001F, A10000000000000000000020, B20000000000000000000003,); name = Products; sourceTree = "<group>";};
-		B20000000000000000000004 /* PenshoreUITests */ = {isa = PBXGroup; children = (B20000000000000000000001,); path = PenshoreUITests; sourceTree = "<group>";};
+		B20000000000000000000004 /* PenshoreUITests */ = {isa = PBXGroup; children = (B20000000000000000000001, B2000000000000000000000E,); path = PenshoreUITests; sourceTree = "<group>";};
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
@@ -84,7 +86,7 @@
 /* Begin PBXSourcesBuildPhase section */
 		A10000000000000000000025 /* Sources */ = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; runOnlyForDeploymentPostprocessing = 0; files = (A10000000000000000000002, A10000000000000000000004, A10000000000000000000006, A10000000000000000000008, A1000000000000000000000A, A1000000000000000000000C, A1000000000000000000000E, A10000000000000000000010, A10000000000000000000012, A10000000000000000000014,);};
 		A10000000000000000000026 /* Sources */ = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; runOnlyForDeploymentPostprocessing = 0; files = (A10000000000000000000016,);};
-		B20000000000000000000005 /* Sources */ = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; runOnlyForDeploymentPostprocessing = 0; files = (B20000000000000000000002,);};
+		B20000000000000000000005 /* Sources */ = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; runOnlyForDeploymentPostprocessing = 0; files = (B20000000000000000000002, B2000000000000000000000F,);};
 /* End PBXSourcesBuildPhase section */
 
 /* Begin PBXTargetDependency section */

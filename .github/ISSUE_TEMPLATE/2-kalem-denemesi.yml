@@ -1,0 +1,73 @@
+name: Kalem denemesi
+description: Gerçek iPad'de yazdın, nasıl hissettirdiğini anlat
+title: "Kalem denemesi: "
+body:
+  - type: input
+    id: cihaz
+    attributes:
+      label: iPad modeli ve iPadOS sürümü
+      placeholder: iPad 6, iPadOS 17.7
+    validations:
+      required: true
+  - type: input
+    id: kalem
+    attributes:
+      label: Kalem
+      placeholder: Apple Pencil 1. nesil
+    validations:
+      required: true
+  - type: dropdown
+    id: gecikme
+    attributes:
+      label: Hızlı yazarken çizgi kalem ucunun gerisinde kalıyor mu?
+      options:
+        - Hayır
+        - Biraz, ama rahatsız etmiyor
+        - Evet, rahatsız ediyor
+    validations:
+      required: true
+  - type: dropdown
+    id: avuc
+    attributes:
+      label: Elini ekrana dayayınca iz kalıyor mu?
+      options:
+        - Hayır
+        - Ara sıra
+        - Sık sık
+    validations:
+      required: true
+  - type: dropdown
+    id: zoom
+    attributes:
+      label: Yakınlaştırınca yazı ve sayfa nasıl?
+      options:
+        - İkisi de net, birbirinden kaymıyor
+        - Bulanıklaşıyor
+        - Yazı ile sayfa birbirinden kayıyor
+    validations:
+      required: true
+  - type: dropdown
+    id: cubuk
+    attributes:
+      label: Kalem çubuğunun yazarken solması nasıl?
+      options:
+        - Rahat
+        - Fark etmedim
+        - Rahatsız ediyor
+    validations:
+      required: true
+  - type: dropdown
+    id: kayit
+    attributes:
+      label: Kaydettiğin yazı PDF'i başka uygulamada açınca görünüyor mu?
+      options:
+        - Evet
+        - Hayır
+        - Denemedim
+    validations:
+      required: true
+  - type: textarea
+    id: not
+    attributes:
+      label: Başka ne fark ettin?
+      description: Alışık olduğun uygulamayla karşılaştırabilirsin.

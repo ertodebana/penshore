@@ -1,0 +1,22 @@
+name: Özellik öner
+description: Okumayı ya da yazmayı daha iyi yapacak bir fikir
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: sorun
+    attributes:
+      label: Neyi yapmakta zorlanıyorsun?
+      description: Çözümden önce sorunu anlat. Hangi PDF'te, ne yaparken karşına çıktı?
+    validations:
+      required: true
+  - type: textarea
+    id: oneri
+    attributes:
+      label: Nasıl çalışsın?
+    validations:
+      required: true
+  - type: textarea
+    id: simdi
+    attributes:
+      label: Şimdi nasıl hallediyorsun?
+      description: Başka bir uygulama kullanıyorsan hangisi, nesi iyi?
