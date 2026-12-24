@@ -81,6 +81,17 @@ final class InkWriterTests: XCTestCase {
         XCTAssertEqual(InkWriter.drawing(in: try page(1))?.strokes.count, 1)
     }
 
+    /// Fosforlu bir satırı kaplayacak kadar kalın olabilmeli.
+    @MainActor
+    func testHighlighterIsWideEnough() throws {
+        try makePDF()
+        let model = try ReaderModel(url: file)
+        model.kind = .highlighter
+        model.widthIndex = 2
+        let tool = try XCTUnwrap(model.currentTool as? PKInkingTool)
+        XCTAssertGreaterThanOrEqual(tool.width, 20, "izin verilen aralık: \(tool.inkType.validWidthRange)")
+    }
+
     // MARK: Yardımcılar
 
     private func makePDF(change: ((PDFPage) -> Void)? = nil) throws {
