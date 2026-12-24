@@ -73,6 +73,8 @@ Kendi PDF'lerinle dene. Biri metinli bir kitap, biri taranmış sayfalar olsun.
 resimleri. Şifreli PDF açılmaz. PDF'te başka uygulamayla eklenmiş notlar dosyada durur ama
 bu sürümde ekranda görünmez.
 
+Linux (GNOME) sürümü ayrı repoda: [penshore-gnome](https://github.com/ertodebana/penshore-gnome).
+
 ## Katkı
 
 Hata bildirmek, fikir vermek ya da kod göndermek için [CONTRIBUTING.md](CONTRIBUTING.md)'ye bak.
