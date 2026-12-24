@@ -15,6 +15,7 @@ struct PenshoreApp: App {
 enum Theme {
     static let ink = UIColor(hex: 0x2456D6)
     static let sun = UIColor(hex: 0xFFD75A)
+    static let marker = UIColor(hex: 0xFFCC00).withAlphaComponent(0.4)
     static let soft = UIColor(hex: 0xE9EEFB)
     static let desk = UIColor(hex: 0xE3E3E8)
     static let ground = UIColor(hex: 0xF4F4F7)

@@ -115,6 +115,21 @@ final class PageCanvasController: UIViewController, PKCanvasViewDelegate, UIGest
         canvas.drawingPolicy = model.fingerDraws ? .anyInput : .pencilOnly
         canvas.pinchGestureRecognizer?.isEnabled = !model.zoomLocked
         doubleTap.isEnabled = !model.fingerDraws && !model.zoomLocked
+        silenceEditMenu(in: canvas)
+    }
+
+    /// PencilKit parmakla dokununca "Tümünü Seç / Boşluk Gir" menüsünü açıyor ve çift dokunmayla
+    /// çakışıyor. Seçim aracı gelene kadar menüyü açan dokunuşlar kapalı.
+    private func silenceEditMenu(in view: UIView) {
+        for gesture in view.gestureRecognizers ?? [] where gesture !== doubleTap {
+            if gesture is UITapGestureRecognizer || gesture is UILongPressGestureRecognizer {
+                gesture.isEnabled = false
+            }
+        }
+        for interaction in view.interactions where interaction is UIEditMenuInteraction {
+            view.removeInteraction(interaction)
+        }
+        view.subviews.forEach(silenceEditMenu(in:))
     }
 
     func undo() {
@@ -138,6 +153,8 @@ final class PageCanvasController: UIViewController, PKCanvasViewDelegate, UIGest
 
     func canvasViewDidEndUsingTool(_ canvasView: PKCanvasView) {
         model.isWriting = false
+        // PencilKit bazı dokunuşları ilk çizimden sonra ekliyor.
+        silenceEditMenu(in: canvas)
         if switchToPencilAfterStroke {
             switchToPencilAfterStroke = false
             model.fingerDraws = false

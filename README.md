@@ -1,14 +1,37 @@
-# Penshore: kalem denemesi
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/logo-beyaz.svg">
+    <img src="docs/logo.svg" alt="Penshore" width="420">
+  </picture>
+</p>
 
-iPad'de PDF açıp üstüne yazdıran ve yazıyı PDF'in içine kaydeden küçük bir uygulama.
-Amacı tek bir soruya cevap vermek: **bu iPad'de yazmak iyi hissettiriyor mu?**
+<p align="center">
+  PDF oku, üstüne yaz. Yazdıkların dosyanın içinde kalsın.
+</p>
 
-- iPadOS 17 ve üstü (iPad 6 dahil), yalnızca iPad
-- Xcode 15 veya üstü
-- Dış kütüphane yok
+<p align="center">
+  <a href="../../actions/workflows/build.yml"><img src="../../actions/workflows/build.yml/badge.svg?branch=main" alt="Derleme durumu"></a>
+</p>
 
-> GitHub'ın Mac'inde Xcode 26.6 ile derlendi; kayıt testleri ve sanal iPad'de dokunarak gezme
-> testi geçti. Gerçek iPad'de ve Apple Pencil'la henüz denenmedi.
+![Bir ders sayfasında fosforluyla çizilmiş başlık, altı çizili cümle ve elle yazılmış not](docs/screens/yazma.png)
+
+| Yakınlaştırınca yazı net kalır | İlk açılış |
+|---|---|
+| ![Sayfa yüzde 250 yakınlaştırılmış, metin ve yazı net](docs/screens/yakin.png) | ![Boş kitaplık, PDF ekle düğmesi ve gün batımı çizimi](docs/screens/ilk-acilis.png) |
+
+Penshore, iPad için sade bir PDF okuyucu. Şu anki sürüm küçük bir **kalem denemesi** ve tek bir
+soruya cevap arıyor: bu iPad'de yazmak iyi hissettiriyor mu?
+
+- Tükenmez, kurşun, fosforlu, silgi; dört renk, üç kalınlık
+- Çift dokunarak ya da kıstırarak yakınlaştırma, zoom kilidi
+- Kalem değince parmakla çizim kapanır, yazarken kalem çubuğu solar
+- Yazı PDF'in içine kaydolur, başka uygulamalarda da görünür, sonradan silinebilir
+
+**Gerekenler:** iPadOS 17 ve üstü (iPad 6 dahil), derlemek için Mac ve Xcode. Dış kütüphane yok.
+
+> GitHub'ın Mac'inde Xcode 26.6 ile derleniyor; kayıt testleri ve sanal iPad'de gezinti testi
+> geçiyor. Gerçek iPad'de ve Apple Pencil'la henüz denenmedi. Denersen
+> [nasıl hissettirdiğini anlat](../../issues/new/choose).
 
 ## iPad'e kurma (Mac'i olan arkadaş için)
 
@@ -49,6 +72,10 @@ Actions sayfasında ilgili çalışmanın altındaki `screens-and-log` dosyasın
 resimleri. Şifreli PDF açılmaz. PDF'te başka uygulamayla eklenmiş notlar dosyada durur ama
 bu sürümde ekranda görünmez.
 
+## Katkı
+
+Hata bildirmek, fikir vermek ya da kod göndermek için [CONTRIBUTING.md](CONTRIBUTING.md)'ye bak.
+
 ## Kod nerede ne yapıyor
 
 | Dosya | İş |
@@ -61,3 +88,4 @@ bu sürümde ekranda görünmez.
 | `ReaderView.swift`, `HomeView.swift` | Ekranlar |
 | `InkWriterTests.swift` | Kayıt testleri |
 | `ScreensTests.swift` | Uygulamayı gezen test |
+| `ReadmeTests.swift` | Bu sayfadaki ekran görüntülerini çeken test |

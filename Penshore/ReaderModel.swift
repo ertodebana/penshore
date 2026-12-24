@@ -65,7 +65,8 @@ final class ReaderModel: ObservableObject {
         case .pencil:
             return inking(.pencil, color: color, width: [2, 4, 8][widthIndex])
         case .highlighter:
-            return inking(.marker, color: Theme.sun, width: [10, 16, 24][widthIndex])
+            // Yarı saydam: altındaki metin siyah kalsın, solmasın.
+            return inking(.marker, color: Theme.marker, width: [10, 16, 24][widthIndex])
         case .eraser:
             return PKEraserTool(.bitmap)
         }

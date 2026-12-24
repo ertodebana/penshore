@@ -39,6 +39,11 @@ final class ScreensTests: XCTestCase {
         point(0.42, 0.50).doubleTap()
         XCTAssertTrue(app.staticTexts["250%"].waitForExistence(timeout: 5))
         sleep(2)
+        // Apple'ın düzenleme menüsü araya girmemeli
+        XCTAssertFalse(app.descendants(matching: .any)["Select All"].exists)
+        point(0.70, 0.60).tap()
+        sleep(1)
+        XCTAssertFalse(app.descendants(matching: .any)["Select All"].exists)
         keep("3-zoomed")
 
         // Geri al, yinele, sayfa çevir
